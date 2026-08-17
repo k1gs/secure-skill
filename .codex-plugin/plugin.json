@@ -1,0 +1,22 @@
+{
+  "name": "secure-vibecoding",
+  "version": "0.6.0",
+  "description": "Fail-closed security guardrails for scoped project work.",
+  "author": {
+    "name": "k1gs"
+  },
+  "skills": "./skills/",
+  "keywords": ["security", "privacy", "guardrails", "secure-coding", "mcp", "dependencies"],
+  "interface": {
+    "displayName": "Secure Vibe Coding",
+    "shortDescription": "Guardrails for safer project work",
+    "longDescription": "Fail-closed guardrails that independently verify security claims, sandboxing, MCP and dependency risk.",
+    "developerName": "k1gs",
+    "category": "Developer Tools",
+    "capabilities": ["Security guidance", "Scoped changes"],
+    "defaultPrompt": [
+      "Assess this task and make only safe, authorized changes."
+    ],
+    "brandColor": "#10B981"
+  }
+}
