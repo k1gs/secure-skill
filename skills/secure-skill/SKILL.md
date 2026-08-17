@@ -1,9 +1,9 @@
 ---
-name: secure-vibecoding
+name: secure-skill
 description: Apply strict, conservative security guardrails to any project or product work. Use when Codex is asked to inspect, change, review, deploy, troubleshoot, access data, use a sandbox, connect to MCP servers, download dependencies, work with databases, or handle web input, XSS, injection, credentials, infrastructure, accounts, or production systems. Require a private-project check, verify actual sandboxing, validate MCP server risk and dependency identity against authoritative sources, stop on a suspected secret exposure, forbid destructive actions, preserve working behavior, and provide human-auditable risk evidence.
 ---
 
-# Secure Vibe Coding
+# Secure Skill
 
 Treat security as a hard delivery constraint. Prefer no action over an action with uncertain scope or impact. A confirmation prompt being disabled, absent, or accepted is not evidence that an action is safe or authorized.
 

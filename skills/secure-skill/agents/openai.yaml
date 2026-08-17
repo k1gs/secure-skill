@@ -1,0 +1,4 @@
+interface:
+  display_name: "Secure Skill"
+  short_description: "Strict guardrails for project security"
+  default_prompt: "Use $secure-skill to assess this task and avoid harmful actions."

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Secure Vibe Coding"
-  short_description: "Strict guardrails for project security"
-  default_prompt: "Use $secure-vibecoding to assess this task, verify the sandbox, and avoid any harmful action."
